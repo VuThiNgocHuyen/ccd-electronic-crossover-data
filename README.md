@@ -35,5 +35,6 @@ Each figure combines
 - (d) `PARCHG.1345_down_defectshallow.ALLK_lw` — hole orbital in the relaxed shallow state.
 
 ## Data (`data/`)
-For every CCD point: `INCAR`, `KPOINTS`, `POSCAR`, `EIGENVAL` (NaP q_1 also `OUTCAR-finish`), and the pydefect_ccd JSON files (`ccd_init.json`, `potential_curve*.json`). POTCAR files are not included (VASP licence).
-
+Download and extract the archive:
+tar xzf paper_fig_data_final.tar.gz
+This creates the folder paper_fig_data_final/ with one sub-folder per figure (…); run the plotting scripts from the corresponding sub-folder.
